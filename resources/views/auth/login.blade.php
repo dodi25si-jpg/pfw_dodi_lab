@@ -69,6 +69,7 @@
 
             <div class="d-grid">
                 <button type="submit" class="btn btn-gray-800">Sign in</button>
+                <a href="{{ route('redirect.google') }}" class="btn btn-secondary w-100"> Login with Google </a>
             </div>
         </form>
     </div>
